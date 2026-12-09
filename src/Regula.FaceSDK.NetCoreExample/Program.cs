@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using Regula.FaceSDK.WebClient.Api;
 using Regula.FaceSDK.WebClient.Model;
+using Regula.FaceSDK.WebClient.Client;
 
 namespace Regula.FaceSDK.NetCoreExample
 {
@@ -18,7 +19,16 @@ namespace Regula.FaceSDK.NetCoreExample
             var face1 = File.ReadAllBytes("resources/face_1.jpg");
             var face2 = File.ReadAllBytes("resources/face_2.jpg");
 
-            var sdk = new FaceSdk(apiBasePath);
+            var configuration = new Configuration
+            {
+                BasePath = apiBasePath,
+                // DefaultHeaders = new Dictionary<string, string>
+                // {
+                // 	{ "Authentication", "value" },
+                // }
+            };
+
+            var sdk = new FaceSdk(configuration);
 
             var matchImage1 = new MatchImage(index: 0, data: face1, type: ImageSource.LIVE);
             var matchImage2 = new MatchImage(index: 1, data: face1, type: ImageSource.DOCUMENT_RFID);

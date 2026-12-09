@@ -1,3 +1,5 @@
+using Regula.FaceSDK.WebClient.Client;
+
 namespace Regula.FaceSDK.WebClient.Api
 {
     public class FaceSdk
@@ -8,6 +10,7 @@ namespace Regula.FaceSDK.WebClient.Api
         public SearchApi SearchApi { get; }
         public HealthcheckApi HealthcheckApi { get; }
         public Liveness20Api LivenessApi { get; }
+        public AuthorizationApi AuthorizationApi { get; }
 
         public FaceSdk(string basePath) 
         {
@@ -17,6 +20,18 @@ namespace Regula.FaceSDK.WebClient.Api
             this.SearchApi = new SearchApi(basePath);
             this.HealthcheckApi = new HealthcheckApi(basePath);
             this.LivenessApi = new Liveness20Api(basePath);
+            this.AuthorizationApi = new AuthorizationApi(basePath);
+        }
+        
+        public FaceSdk(Configuration configuration) 
+        {
+            this.MatchingApi = new MatchApi(configuration);
+            this.GroupApi = new GroupApi(configuration);
+            this.PersonApi = new PersonApi(configuration);
+            this.SearchApi = new SearchApi(configuration);
+            this.HealthcheckApi = new HealthcheckApi(configuration);
+            this.LivenessApi = new Liveness20Api(configuration);
+            this.AuthorizationApi = new AuthorizationApi(configuration);
         }
     }
 }

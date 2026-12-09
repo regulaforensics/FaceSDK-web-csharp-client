@@ -1,3 +1,4 @@
+src/Regula.FaceSDK.WebClient/Api/AuthorizationApi.cs
 src/Regula.FaceSDK.WebClient/Api/GroupApi.cs
 src/Regula.FaceSDK.WebClient/Api/HealthcheckApi.cs
 src/Regula.FaceSDK.WebClient/Api/Liveness20Api.cs
@@ -72,6 +73,9 @@ src/Regula.FaceSDK.WebClient/Model/ImagePage.cs
 src/Regula.FaceSDK.WebClient/Model/ImagePageItems.cs
 src/Regula.FaceSDK.WebClient/Model/ImageSource.cs
 src/Regula.FaceSDK.WebClient/Model/LivenessType.cs
+src/Regula.FaceSDK.WebClient/Model/LoginError.cs
+src/Regula.FaceSDK.WebClient/Model/LoginRequest.cs
+src/Regula.FaceSDK.WebClient/Model/LoginResponse.cs
 src/Regula.FaceSDK.WebClient/Model/MatchAndSearchRequest.cs
 src/Regula.FaceSDK.WebClient/Model/MatchAndSearchRequestImagesItem.cs
 src/Regula.FaceSDK.WebClient/Model/MatchAndSearchResponse.cs
